@@ -8,4 +8,5 @@
 * se inicio el desarrollo de el Software requirements specification (S.R.S)<br/>
 <------------------------------31/03/16-----------------------------------><br/>
 * se realizo la entrevista #2 con el cliente <br/>
- 
+<------------------------------02/04/16-----------------------------------><br/>
+ * se analiza y se documenta la entrevista #2
