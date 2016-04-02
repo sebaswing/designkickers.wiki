@@ -7,5 +7,5 @@
 * se organizo la entrevista por medio de temas <br/>
 * se inicio el desarrollo de el Software requirements specification (S.R.S)<br/>
 <------------------------------31/03/16-----------------------------------><br/>
-
+* se realizo la entrevista #2 con el cliente <br/>
  
