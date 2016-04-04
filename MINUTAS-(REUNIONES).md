@@ -11,7 +11,7 @@
 <------------------------------02/04/16-----------------------------------><br/>
  * se analiza y se documenta la entrevista #2<br/>
 <------------------------------03/04/16-----------------------------------><br/>
-* se completó el análisis la entrevista #2
-* se completo el SRS
+* se completó el análisis la entrevista #2<br/>
+* se completo el SRS<br/>
 <------------------------------02/04/16-----------------------------------><br/>
-* se terminó la revisión de los documentos entrevista #1, entrevista #2 , SRS y se entregaron para confirmación del cliente.
+* se terminó la revisión de los documentos entrevista #1, entrevista #2 , SRS y se entregaron para confirmación del cliente.<br/>
