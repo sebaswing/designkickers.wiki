@@ -9,7 +9,7 @@
 <------------------------------31/03/16-----------------------------------><br/>
 * se realizó la entrevista #2 con el cliente <br/>
 <------------------------------02/04/16-----------------------------------><br/>
- * se analiza y se documenta la entrevista #2<br/>
+* se analiza y se documenta la entrevista #2<br/>
 <------------------------------03/04/16-----------------------------------><br/>
 * se completó el análisis la entrevista #2<br/>
 * se completo el SRS<br/>
