@@ -1,5 +1,5 @@
-Maximiliano Francesconi: rol()
+Maximiliano Francesconi: rol(Scrum Team)
 
-Fabrizio Gardella :rol()
+Julian Gardella :rol(Scrum T∫eam)
 
-Juan Sebastián Beltrán:rol()
+Juan Sebastián Beltrán:rol(Scrum Master)
